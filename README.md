@@ -15,8 +15,8 @@ Este projeto implementa um **Gêmeo Digital (Digital Twin)** completo para simul
 
 ```bash
 # SSH - Máquina Virtual
-ssh ginfragrad05@cloudgrad.icmc.usp.br -p <porta>
-senha: Lq4xzVR4
+ssh <usuario>@cloudgrad.icmc.usp.br -p <porta>
+# credenciais fornecidas pelo professor da disciplina (não versionadas)
 
 # Web - Dashboard
 http://cloudgrad.icmc.usp.br:5191/
